@@ -1,0 +1,1037 @@
+{
+ "version": 1,
+ "tips": [
+  {
+   "id": "drv1",
+   "cat": "driving",
+   "titleEn": "Tee it high, swing up",
+   "titleKo": "티는 높게, 스윙은 위로",
+   "bodyEn": "Modern drivers are built to be hit on the upswing. Tee the ball so half of it shows above the clubhead and feel like you're sweeping it off the peg — that's where the high launch and low spin come from.",
+   "bodyKo": "요즘 드라이버는 임팩트에서 클럽이 올라가는 궤적으로 맞을 때 가장 잘 날아갑니다. 공의 절반이 헤드 위로 보이게 티를 높이고, 티에서 쓸어 올린다는 느낌으로 스윙하세요 — 높은 탄도와 낮은 스핀은 여기서 나옵니다."
+  },
+  {
+   "id": "drv2",
+   "cat": "driving",
+   "titleEn": "Finish your backswing",
+   "titleKo": "백스윙을 끝까지",
+   "bodyEn": "Most amateurs quit the backswing early and rush down. Make a full shoulder turn — chest facing away from the target at the top — then let the downswing start from the ground up.",
+   "bodyKo": "아마추어는 대부분 백스윙을 일찍 끊고 급하게 내려칩니다. 어깨를 충분히 돌려 가슴이 목표 반대쪽을 볼 정도까지 가져간 뒤, 발바닥부터 시작되는 다운스윙을 시작하세요."
+  },
+  {
+   "id": "drv3",
+   "cat": "driving",
+   "titleEn": "Aim the whole body",
+   "titleKo": "몸 전체로 조준",
+   "bodyEn": "Set your feet, knees, hips and shoulders parallel to the target line. Most pull-slices start with shoulders aimed left and a face that never catches up.",
+   "bodyKo": "발·무릎·골반·어깨를 모두 목표선과 나란히 맞추세요. 왼쪽으로 당기는 샷의 대부분은 어깨가 왼쪽을 향한 채 페이스가 따라오지 못해서 생깁니다."
+  },
+  {
+   "id": "drv4",
+   "cat": "driving",
+   "titleEn": "When in doubt, swing at 80%",
+   "titleKo": "고민될 땐 80% 파워",
+   "bodyEn": "A smooth 80% driver swing travels nearly as far as a hard one and finds far more fairways. If you feel your grip tighten, ease off.",
+   "bodyKo": "부드럽게 80% 힘으로 친 드라이버가 거의 같은 거리로 훨씬 많은 페어웨이를 지킵니다. 그립에 힘이 들어가는 느낌이 들면 힘을 빼세요."
+  },
+  {
+   "id": "irn1",
+   "cat": "irons",
+   "titleEn": "Hit the ball, then the turf",
+   "titleKo": "공 먼저, 잔디는 나중",
+   "bodyEn": "A crisp iron shot starts with a downward strike: hands slightly ahead of the ball at impact, ball-first contact, then a small divot in front of it. That's where spin and control come from.",
+   "bodyKo": "정확한 아이언 샷의 핵심은 내려치는 임팩트입니다. 임팩트 때 손이 공보다 살짝 앞에 있어야 공을 먼저 맞히고 그 앞에 작은 디봇이 생깁니다. 스핀과 정확도가 여기서 나옵니다."
+  },
+  {
+   "id": "irn2",
+   "cat": "irons",
+   "titleEn": "One extra club, three-quarter swing",
+   "titleKo": "한 클럽 크게, 3/4 스윙",
+   "bodyEn": "Most amateurs come up short. Take one more club than you think and make a controlled three-quarter swing — you'll hit more greens and be closer to the pin.",
+   "bodyKo": "대부분의 아마추어는 거리가 짧게 떨어집니다. 생각보다 한 클럽 더 크게 잡고 부드럽게 3/4 스윙을 해보세요 — 그린을 더 많이 지키고 홀에 더 가깝게 붙습니다."
+  },
+  {
+   "id": "irn3",
+   "cat": "irons",
+   "titleEn": "Let the divot tell the truth",
+   "titleKo": "디봇으로 확인하기",
+   "bodyEn": "Sweeping the turf with no divot usually means hitting up on it. A thick, deep trench means hitting fat. Aim for a shallow, grass-thin divot in front of the ball.",
+   "bodyKo": "디봇 없이 바닥만 쓸면 보통 공을 올려 치는 것이고, 두꺼운 흙이 파이면 뒤땅입니다. 공 앞에 얇게 잔디만 깎이는 디봇을 목표로 하세요."
+  },
+  {
+   "id": "irn4",
+   "cat": "irons",
+   "titleEn": "Strike the center",
+   "titleKo": "페이스 가운데로",
+   "bodyEn": "Chalk the face or use impact spray on the range. Heel and toe hits lose 10–15 yards even though the swing felt the same — center strikes repeat.",
+   "bodyKo": "연습장에서 페이스에 초크나 임팩트 스프레이를 발라 보세요. 스윙 느낌은 같아도 힐·토에 맞으면 10~15야드가 줄어듭니다 — 가운데 맞히는 것이 반복의 비결입니다."
+  },
+  {
+   "id": "wdg1",
+   "cat": "wedges",
+   "titleEn": "Learn three wedge distances",
+   "titleKo": "웨지 거리 3개를 외우기",
+   "bodyEn": "Know the full, three-quarter and half-swing distance for each wedge. A score from 100 yards is simply picking the right number, not hitting a hard shot.",
+   "bodyKo": "웨지마다 풀 스윙·3/4·하프 스윙 거리를 알아 두세요. 100야드 어프로치는 어려운 샷이 아니라 알맞은 숫자를 고르는 일이 됩니다."
+  },
+  {
+   "id": "wdg2",
+   "cat": "wedges",
+   "titleEn": "Take enough club on the cut shot",
+   "titleKo": "컷 샷은 크게 잡기",
+   "bodyEn": "An open face and a cut swing add loft and lose distance. Take one more club and commit to the swing — a decelerating wedge comes up way short.",
+   "bodyKo": "페이스를 열고 컷 스윙을 하면 로프트가 늘어 거리가 줄어듭니다. 한 클럽 크게 잡고 끝까지 스윙하세요 — 웨지가 감속하면 거리가 훨씬 짧아집니다."
+  },
+  {
+   "id": "wdg3",
+   "cat": "wedges",
+   "titleEn": "Grip down to take yardage off",
+   "titleKo": "그립을 짧게 잡아 거리 줄이기",
+   "bodyEn": "To take 5 yards off a full wedge, grip down one inch and make the same swing. It is more repeatable than a half swing.",
+   "bodyKo": "풀 웨지에서 5야드를 줄이려면 그립을 1인치 짧게 잡고 평소처럼 스윙하세요. 하프 스윙보다 훨씬 일관됩니다."
+  },
+  {
+   "id": "wdg4",
+   "cat": "wedges",
+   "titleEn": "Trust the bounce",
+   "titleKo": "바운스를 믿기",
+   "bodyEn": "Don't fight the sole into the turf. Hit slightly behind the ball and let the bounce slide under it — that is what the wedge is built for.",
+   "bodyKo": "솔이 잔디에 파고들지 않게 하세요. 공 뒤를 살짝 먼저 치면서 바운스가 잔디 밑을 미끄러지게 두세요 — 웨지가 바로 그렇게 만들어진 클럽입니다."
+  },
+  {
+   "id": "snd1",
+   "cat": "sand",
+   "titleEn": "Hit the sand, not the ball",
+   "titleKo": "공이 아니라 모래를 치기",
+   "bodyEn": "For greenside bunkers, aim two inches behind the ball, open the face, and take a full, accelerating swing. The ball rides out on the cushion of sand.",
+   "bodyKo": "그린 옆 벙커에서는 공 뒤 2인치를 노리고 페이스를 연 뒤 끝까지 가속해서 스윙하세요. 공은 모래 쿠션을 타고 빠져나옵니다."
+  },
+  {
+   "id": "snd2",
+   "cat": "sand",
+   "titleEn": "Wiggle your feet in",
+   "titleKo": "발을 모래에 박고 서기",
+   "bodyEn": "Dig your feet in until you're stable and lower your hands a little at address. A level, balanced base is worth more than any technique tip.",
+   "bodyKo": "발을 모래에 푹 박아 자리를 잡고 어드레스에서 손을 살짝 낮추세요. 수평이고 균형 잡힌 하체가 어떤 기술보다 중요합니다."
+  },
+  {
+   "id": "snd3",
+   "cat": "sand",
+   "titleEn": "Finish the swing",
+   "titleKo": "스윙을 끝까지",
+   "bodyEn": "The number one bunker error is quitting at the ball. The club should finish at least at belt height — the ball comes out on a full follow-through.",
+   "bodyKo": "벙커 샷 1순위 실수는 공에서 스윙을 멈추는 것입니다. 클럽이 벨트 높이 이상까지 올라가게 끝까지 휘둘러야 공이 제대로 빠져나옵니다."
+  },
+  {
+   "id": "snd4",
+   "cat": "sand",
+   "titleEn": "Longer bunker shots: less sand",
+   "titleKo": "긴 벙커 샷: 모래를 덜",
+   "bodyEn": "For a 30–40 yard bunker shot, use a gap or pitching wedge, take less sand and a longer swing — but still hit the sand first.",
+   "bodyKo": "30~40야드 벙커 샷은 갭·피칭 웨지로 모래를 덜 쥐고 스윙을 길게 가져가세요. 그래도 모래를 먼저 친다는 원칙은 그대로입니다."
+  },
+  {
+   "id": "put1",
+   "cat": "putting",
+   "titleEn": "Putt to a spot, not the hole",
+   "titleKo": "홀 말고 지점을 보고 퍼트",
+   "bodyEn": "Choose a spot a foot in front of the ball on your line and roll it over that. It trains your eyes to see the break.",
+   "bodyKo": "공 앞 한 뼘 정도의 라인 위 지점을 정해 두고 그 위로 굴리세요. 브레이크를 보는 감각이 좋아집니다."
+  },
+  {
+   "id": "put2",
+   "cat": "putting",
+   "titleEn": "Keep the head still",
+   "titleKo": "머리는 안 움직이기",
+   "bodyEn": "Listen for the ball to drop — don't look up early. The head stays down until well after impact.",
+   "bodyKo": "공이 들어가는 소리를 들으세요 — 홀에 들어가는지 미리 보지 마세요. 임팩트가 끝나고 한참 뒤까지 머리는 그대로입니다."
+  },
+  {
+   "id": "put3",
+   "cat": "putting",
+   "titleEn": "Uphill firm, downhill die",
+   "titleKo": "오르막은 단단하게, 내리막은 죽이듯",
+   "bodyEn": "On uphill putts roll it 12–18 inches past the hole. Downhill putts should barely have enough speed to reach — the slope keeps it creeping.",
+   "bodyKo": "오르막 퍼트는 홀을 12~18인치 지나칠 만큼 단단하게 치세요. 내리막 퍼트는 겨우 도달할 정도의 세기로 — 경사가 남은 속도를 이어 가며 굴립니다."
+  },
+  {
+   "id": "put4",
+   "cat": "putting",
+   "titleEn": "The first 10 feet matter most",
+   "titleKo": "10피트 안쪽 연습이 최고",
+   "bodyEn": "Most three-putts come from missing the first putt by a lot. Practicing 3–10 footers lowers your score faster than anything else on the green.",
+   "bodyKo": "쓰리퍼트의 대부분은 첫 퍼트가 홀에서 크게 벗어나서 생깁니다. 3~10피트 퍼트를 연습하는 것이 그린 위에서 가장 빨리 점수를 줄이는 방법입니다."
+  },
+  {
+   "id": "cm1",
+   "cat": "course",
+   "titleEn": "Pick the fat part of the green",
+   "titleKo": "그린의 넓은 쪽을 노리기",
+   "bodyEn": "Aim for the center of the green, not the flag. The middle is the widest, most forgiving target — and two putts from 30 feet beat bogeys from the rough.",
+   "bodyKo": "깃발이 아니라 그린 가운데를 노리세요. 가운데가 가장 넓고 관대한 목표이며, 30피트에서의 2퍼트가 러프에서의 보기보다 낫습니다."
+  },
+  {
+   "id": "cm2",
+   "cat": "course",
+   "titleEn": "Know your miss",
+   "titleKo": "내 실수를 알기",
+   "bodyEn": "Every shot should have a miss you can live with. Aim so that your usual miss lands short of trouble and leaves an easy next shot.",
+   "bodyKo": "모든 샷에는 받아들일 수 있는 실수가 있어야 합니다. 평소 실수가 해저드 전에 떨어져 다음 샷이 쉬워지도록 조준하세요."
+  },
+  {
+   "id": "cm3",
+   "cat": "course",
+   "titleEn": "Between clubs? Take the longer one",
+   "titleKo": "클럽 사이 거리라면 긴 클럽",
+   "bodyEn": "When you're between clubs, take the longer one and swing easier. Short and in play beats long and in trouble every time.",
+   "bodyKo": "클럽 사이의 거리라면 더 긴 클럽을 잡고 부드럽게 스윙하세요. 짧아도 플레이 가능한 곳이 길어서 해저드에 빠지는 것보다 언제나 낫습니다."
+  },
+  {
+   "id": "cm4",
+   "cat": "course",
+   "titleEn": "Play to your favorite number",
+   "titleKo": "좋아하는 거리 만들기",
+   "bodyEn": "If your 150-yard club is your favorite, lay up to 150 yards on par 5s and long par 4s. A confident full swing beats an awkward 40-yard shot.",
+   "bodyKo": "150야드가 가장 편한 클럽이라면 파5나 긴 파4에서 일부러 150야드를 남기세요. 자신 있는 풀 스윙이 어정쩡한 40야드 샷보다 훨씬 낫습니다."
+  }
+ ],
+ "chipTypes": [
+  {
+   "id": "bump",
+   "nameEn": "Bump-and-Run",
+   "nameKo": "굴리기 (범프앤런)",
+   "clubEn": "8–9 iron",
+   "clubKo": "8~9번 아이언",
+   "carryPct": 25,
+   "loftDeg": 34,
+   "peakPct": 5,
+   "bounces": 2,
+   "risk": 1,
+   "bestEn": "Firm, clean lie with plenty of green in front — the safest chip for most amateurs.",
+   "bestKo": "단단하고 깨끗한 라이, 앞에 그린이 넓게 있을 때 — 대부분의 아마추어에게 가장 안전한 칩샷.",
+   "steps": [
+    {
+     "checkEn": [
+      "Stand narrow, ball slightly back of center",
+      "Choke down; hands slightly ahead, eyes over the ball"
+     ],
+     "checkKo": [
+      "스탠스는 좁게, 볼은 가운데보다 살짝 뒤쪽",
+      "그립은 짧게, 손은 살짝 앞으로 — 눈은 공 위에"
+     ],
+     "lengthEn": "Feet close together, 60% of weight on the front foot",
+     "lengthKo": "발을 붙여 서고 체중의 60%를 앞발에",
+     "landingEn": "Pick a spot just on the green — the ball lands there and releases",
+     "landingKo": "그린 앞쪽의 한 지점을 정하세요 — 공은 그곳에 떨어져 굴러갑니다",
+     "faultEn": "Weight hanging back on the rear foot",
+     "faultKo": "체중이 뒷발에 남아 있는 것",
+     "fixEn": "Press the front foot down and keep your sternum over the ball",
+     "fixKo": "앞발을 눌러 딛고 가슴을 공 위에 두세요",
+     "drillEn": "10 balls with feet together — feel the weight stay forward",
+     "drillKo": "발을 모으고 10개 — 체중이 앞에 남는 느낌 익히기"
+    },
+    {
+     "checkEn": [
+      "Arms and shoulders only — no wrist hinge",
+      "Club goes back low and straight along the toe line"
+     ],
+     "checkKo": [
+      "팔과 어깨만 — 손목은 꺾지 않기",
+      "클럽은 낮게, 발끝 선을 따라 곧게 뒤로"
+     ],
+     "lengthEn": "Hands barely past the knee — putting-stroke length",
+     "lengthKo": "손이 무릎을 살짝 지날 정도 — 퍼트 스트로크 길이",
+     "landingEn": "Same landing spot every time",
+     "landingKo": "매번 같은 착지 지점",
+     "faultEn": "Picking the club up steeply",
+     "faultKo": "클럽을 위로 뻣뻣하게 들어 올리는 것",
+     "fixEn": "Sweep the clubhead back along the grass",
+     "fixKo": "클럽헤드를 잔디를 따라 낮게 끌어 가세요",
+     "drillEn": "Make 20 backswings brushing the turf",
+     "drillKo": "잔디를 스치며 20번 백스윙"
+    },
+    {
+     "checkEn": [
+      "Hands stay ahead of the clubhead",
+      "Ball first, a sliver of grass after"
+     ],
+     "checkKo": [
+      "손이 클럽헤드보다 앞에 유지",
+      "공 먼저, 그다음 얇게 잔디"
+     ],
+     "lengthEn": "Same speed as the backswing — never decelerate",
+     "lengthKo": "백스윙과 같은 속도 — 절대 감속하지 않기",
+     "landingEn": "The ball lands just on the green",
+     "landingKo": "공이 그린 앞쪽에 떨어지는 순간",
+     "faultEn": "Flipping the wrists and adding loft",
+     "faultKo": "손목을 풀어 로프트가 늘어나는 것",
+     "fixEn": "Feel the lead wrist stay firm through impact",
+     "fixKo": "임팩트를 지날 때 앞손목을 단단히 유지",
+     "drillEn": "Put a coin 2 inches behind the ball and miss it",
+     "drillKo": "공 뒤 2인치에 동전을 놓고 동전은 치지 않기"
+    },
+    {
+     "checkEn": [
+      "Club stays low to the ground after contact",
+      "Both arms swing together like a putt"
+     ],
+     "checkKo": [
+      "임팩트 후 클럽은 땅에 낮게",
+      "두 팔이 퍼트처럼 함께 움직이기"
+     ],
+     "lengthEn": "About 1.5× the backswing (1 : 1.5)",
+     "lengthKo": "백스윙의 약 1.5배 (1 : 1.5)",
+     "landingEn": "The ball is rolling out toward the hole",
+     "landingKo": "공이 홀을 향해 굴러가는 중",
+     "faultEn": "Stopping the club at the ball",
+     "faultKo": "공에서 클럽을 멈추는 것",
+     "fixEn": "Accelerate — let the club finish the stroke",
+     "fixKo": "가속하세요 — 클럽이 스트로크를 끝내게 두세요",
+     "drillEn": "Roll 10 balls to the hole gripping an 8-iron",
+     "drillKo": "8번 아이언을 잡고 홀까지 10번 굴리기"
+    },
+    {
+     "checkEn": [
+      "Look at the landing spot, count to 3, then look up",
+      "Club finishes low, pointing at the hole"
+     ],
+     "checkKo": [
+      "착지 지점을 보고 셋을 센 뒤 고개를 들기",
+      "클럽은 홀을 가리키며 낮게 끝나기"
+     ],
+     "lengthEn": "A full, relaxed follow-through",
+     "lengthKo": "힘 뺀 온전한 팔로스루",
+     "landingEn": "Ball rolls out like a putt — read the speed",
+     "landingKo": "퍼트처럼 굴러갑니다 — 속도를 읽으세요",
+     "faultEn": "Looking up early to watch the ball",
+     "faultKo": "공을 보려고 일찍 고개를 드는 것",
+     "fixEn": "Hold the finish until the ball passes the hole",
+     "fixKo": "공이 홀을 지날 때까지 피니시를 유지",
+     "drillEn": "Play 5 bump-and-runs with your eyes closed at impact",
+     "drillKo": "임팩트 순간 눈을 감고 범프앤런 5번"
+    }
+   ]
+  },
+  {
+   "id": "high",
+   "nameEn": "High Soft",
+   "nameKo": "띄우기 (하이 소프트)",
+   "clubEn": "56–60° wedge",
+   "clubKo": "56~60도 웨지",
+   "carryPct": 80,
+   "loftDeg": 56,
+   "peakPct": 16,
+   "bounces": 1,
+   "risk": 3,
+   "bestEn": "You must carry a bunker, rough or ridge and stop the ball quickly — needs a clean lie.",
+   "bestKo": "벙커·러프·언덕을 넘겨 공을 빨리 세워야 할 때 — 깨끗한 라이가 필요합니다.",
+   "steps": [
+    {
+     "checkEn": [
+      "Open the face slightly, then take your grip",
+      "Ball forward, weight 55% forward, hands level with the ball"
+     ],
+     "checkKo": [
+      "페이스를 살짝 열고 그다음 그립 잡기",
+      "볼은 앞쪽, 체중 55% 앞, 손은 공과 같은 높이"
+     ],
+     "lengthEn": "Stand slightly wider than a bump-and-run",
+     "lengthKo": "범프앤런보다 조금 넓게 서기",
+     "landingEn": "Landing ring — about 4 out of 5 yards of the flight",
+     "landingKo": "착지 링 — 비행 거리의 약 5분의 4 지점",
+     "faultEn": "Closing the face after you open it",
+     "faultKo": "열어 놓은 페이스가 그립을 잡으며 닫히는 것",
+     "fixEn": "Set the face first, then grip — the hands sit on the same line",
+     "fixKo": "페이스를 먼저 세팅한 뒤 그립 — 두 손이 같은 선에 오게",
+     "drillEn": "Open the face on 10 practice setup routines",
+     "drillKo": "어드레스 루틴에서 페이스 열기를 10번"
+    },
+    {
+     "checkEn": [
+      "Hinge your wrists early — the club goes up, not back",
+      "Shoulders turn only a little; let the arms swing"
+     ],
+     "checkKo": [
+      "손목을 일찍 꺾기 — 클럽은 뒤가 아니라 위로",
+      "어깨 회전은 조금만, 팔이 스윙하게"
+     ],
+     "lengthEn": "Hands to waist height — a three-quarter pitch",
+     "lengthKo": "손이 허리 높이까지 — 3/4 피치 크기",
+     "landingEn": "Keep the landing ring fixed in your mind",
+     "landingKo": "머릿속에 착지 링을 고정해 두기",
+     "faultEn": "No wrist hinge — a low sweep that catches the ball thin",
+     "faultKo": "손목을 안 꺾어 낮게 쓸다 얇게 맞는 것",
+     "fixEn": "Feel the butt of the club point at your belly at the top",
+     "fixKo": "백스윙 꼭대기에서 그립 끝이 배꼽을 가리키는 느낌",
+     "drillEn": "20 backswings focusing on the wrist hinge",
+     "drillKo": "손목 힌지에 집중해 20번 백스윙"
+    },
+    {
+     "checkEn": [
+      "Accelerate through the ball — never bail out",
+      "Chip the ball clean with the bounce just under it"
+     ],
+     "checkKo": [
+      "공을 지나며 가속 — 절대 빠지지 않기",
+      "바운스를 공 바로 밑에 두고 깨끗하게"
+     ],
+     "lengthEn": "Full speed — commit to the swing",
+     "lengthKo": "온전한 스피드 — 과감하게",
+     "landingEn": "Ball is at its peak, heading for the ring",
+     "landingKo": "공이 정점을 지나 링으로 향하는 순간",
+     "faultEn": "Decelerating and hitting it fat",
+     "faultKo": "감속해서 뒤땅 치는 것",
+     "fixEn": "Think 'one more club' and make a full finish",
+     "fixKo": "'한 클럽 크게'라고 생각하고 끝까지 피니시",
+     "drillEn": "Hit 10 shots counting a slow 3-beat rhythm out loud",
+     "drillKo": "천천히 세 박자를 세며 10번 치기"
+    },
+    {
+     "checkEn": [
+      "Club finishes high, hands past your lead hip",
+      "Chest faces the target — nearly a full pitch finish"
+     ],
+     "checkKo": [
+      "클럽은 높게, 손은 앞쪽 골반을 지나기",
+      "가슴은 목표를 향해 — 거의 풀 피치 피니시"
+     ],
+     "lengthEn": "As long as the shot deserves",
+     "lengthKo": "샷에 맞는 만큼 충분히 길게",
+     "landingEn": "The ball bounces and checks near the hole",
+     "landingKo": "공이 홀 근처에서 튀고 섭니다",
+     "faultEn": "Stopping the follow-through",
+     "faultKo": "팔로스루를 멈추는 것",
+     "fixEn": "Let the club swing itself to the finish",
+     "fixKo": "클럽이 스스로 피니시까지 가게 두세요",
+     "drillEn": "Freeze the finish for 3 seconds on every shot",
+     "drillKo": "매 샷마다 피니시를 3초간 멈춰 서기"
+    },
+    {
+     "checkEn": [
+      "Hold the pose and watch the ball land",
+      "Check that the divot is a small scoop, not a trench"
+     ],
+     "checkKo": [
+      "자세를 유지하며 공의 착지를 보기",
+      "디봇이 큰 구덩이가 아니라 작은 스쿠프인지 확인"
+     ],
+     "lengthEn": "Full finish, weight on the front foot",
+     "lengthKo": "체중은 앞발에, 온전한 피니시",
+     "landingEn": "Ball stops softly — read the check",
+     "landingKo": "공이 부드럽게 섭니다 — 체크를 읽으세요",
+     "faultEn": "Looking up before contact",
+     "faultKo": "임팩트 전에 고개를 드는 것",
+     "fixEn": "Stay in the pose until the ball stops",
+     "fixKo": "공이 멈출 때까지 자세를 유지",
+     "drillEn": "Play 10 high-soft shots to a towel on the green",
+     "drillKo": "그린 위 수건을 목표로 하이 소프트 10번"
+    }
+   ]
+  },
+  {
+   "id": "standard",
+   "nameEn": "Standard Chip",
+   "nameKo": "기본 칩샷",
+   "clubEn": "PW",
+   "clubKo": "피칭 웨지 (PW)",
+   "carryPct": 50,
+   "loftDeg": 46,
+   "peakPct": 10,
+   "bounces": 2,
+   "risk": 1,
+   "bestEn": "The all-purpose chip when you have a little green to work with.",
+   "bestKo": "그린 앞 여유가 조금 있을 때 두루 쓰는 기본 칩샷.",
+   "steps": [
+    {
+     "checkEn": [
+      "Narrow stance, ball center, hands slightly ahead",
+      "Weight 55% forward — quiet lower body"
+     ],
+     "checkKo": [
+      "좁은 스탠스, 볼은 가운데, 손은 살짝 앞",
+      "체중 55% 앞 — 하체는 조용히"
+     ],
+     "lengthEn": "A natural, comfortable chip address",
+     "lengthKo": "편안한 기본 칩 어드레스",
+     "landingEn": "Halfway between the ball and the hole",
+     "landingKo": "공과 홀의 중간 지점",
+     "faultEn": "Ball too far forward — adding loft",
+     "faultKo": "볼이 너무 앞에 있어 로프트가 늘어나는 것",
+     "fixEn": "Play the ball a touch behind center",
+     "fixKo": "볼을 가운데보다 살짝 뒤에 놓으세요",
+     "drillEn": "10 practice setups, checking hand position in a mirror",
+     "drillKo": "거울을 보며 어드레스 10번 확인"
+    },
+    {
+     "checkEn": [
+      "Small shoulder turn, slight wrist set",
+      "Club swings back on a gentle arc"
+     ],
+     "checkKo": [
+      "작은 어깨 회전, 살짝 손목 세팅",
+      "클럽은 완만한 호를 그리며 뒤로"
+     ],
+     "lengthEn": "Hands to mid-shin — a controlled backswing",
+     "lengthKo": "손이 정강이 중간 높이 — 절제된 백스윙",
+     "landingEn": "Eyes locked on the landing spot",
+     "landingKo": "착지 지점에 시선 고정",
+     "faultEn": "Too long a backswing for the distance",
+     "faultKo": "거리에 비해 백스윙이 너무 큰 것",
+     "fixEn": "Shorten the backswing and accelerate through",
+     "fixKo": "백스윙을 줄이고 임팩트에서 가속하세요",
+     "drillEn": "20 half-backswings, pausing a second at the top",
+     "drillKo": "하프 백스윙 20번, 꼭대기에서 1초 멈추기"
+    },
+    {
+     "checkEn": [
+      "Hands lead the clubhead into the ball",
+      "Contact the ball cleanly, then a thin divot"
+     ],
+     "checkKo": [
+      "손이 클럽헤드를 이끌며 임팩트",
+      "공을 깨끗하게 친 뒤 얇은 디봇"
+     ],
+     "lengthEn": "Smooth acceleration, same tempo",
+     "lengthKo": "부드러운 가속, 같은 템포",
+     "landingEn": "Ball lands and hops once",
+     "landingKo": "공이 떨어져 한 번 튀는 순간",
+     "faultEn": "Scooping under the ball with the wrists",
+     "faultKo": "손목으로 공 밑을 퍼 올리는 것",
+     "fixEn": "Keep the hands ahead until impact is done",
+     "fixKo": "임팩트가 끝날 때까지 손을 앞에 두세요",
+     "drillEn": "Hit 10 chips off a tight lie",
+     "drillKo": "단단한 라이에서 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Clubhead passes the hands after impact",
+      "Follow-through is about twice the backswing"
+     ],
+     "checkKo": [
+      "임팩트 후 클럽헤드가 손을 지나가기",
+      "팔로스루는 백스윙의 약 2배"
+     ],
+     "lengthEn": "2 : 1 follow-through to backswing",
+     "lengthKo": "백스윙 대비 팔로스루 2 : 1",
+     "landingEn": "The ball checks and rolls out",
+     "landingKo": "공이 튀어서 굴러갑니다",
+     "faultEn": "Quitting on the shot",
+     "faultKo": "스윙을 중간에 끊는 것",
+     "fixEn": "Let the club swing to the target",
+     "fixKo": "클럽이 목표까지 스윙하게 두세요",
+     "drillEn": "10 chips, holding the finish for 2 seconds",
+     "drillKo": "피니시를 2초간 유지하며 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Hold the finish, count to 2, then watch",
+      "Weight finishes on the front foot"
+     ],
+     "checkKo": [
+      "피니시에서 하나 둘 센 뒤 공 보기",
+      "마무리 체중은 앞발에"
+     ],
+     "lengthEn": "Balanced, chest facing the target",
+     "lengthKo": "균형 있게, 가슴은 목표를 향해",
+     "landingEn": "Ball rolls out toward the hole",
+     "landingKo": "공이 홀을 향해 굴러갑니다",
+     "faultEn": "Falling back out of the shot",
+     "faultKo": "스윙 뒤에 몸이 뒤로 넘어가는 것",
+     "fixEn": "Finish tall on the front leg",
+     "fixKo": "앞다리로 지탱하며 곧게 서기",
+     "drillEn": "Play 10 standard chips to a target 3 feet from the hole",
+     "drillKo": "홀에서 3피트 지점을 목표로 기본 칩 10번"
+    }
+   ]
+  },
+  {
+   "id": "low_check",
+   "nameEn": "Low Check",
+   "nameKo": "로우 체크",
+   "clubEn": "GW / 52°",
+   "clubKo": "갭 웨지 (GW)",
+   "carryPct": 60,
+   "loftDeg": 50,
+   "peakPct": 9,
+   "bounces": 1,
+   "risk": 2,
+   "bestEn": "Firm green with the pin toward the front — low flight, one hop and stop.",
+   "bestKo": "단단한 그린, 핀이 앞쪽일 때 — 낮게 날아 한 번 튀고 섭니다.",
+   "steps": [
+    {
+     "checkEn": [
+      "Ball center-back, hands ahead, weight slightly forward",
+      "Face square or a touch open"
+     ],
+     "checkKo": [
+      "볼은 가운데보다 뒤, 손은 앞, 체중은 살짝 앞",
+      "페이스는 스퀘어 또는 살짝 열기"
+     ],
+     "lengthEn": "A normal chip stance",
+     "lengthKo": "평범한 칩 어드레스",
+     "landingEn": "Landing ring about 2/3 of the way to the hole",
+     "landingKo": "홀까지 3분의 2 지점",
+     "faultEn": "Ball too far back — too steep",
+     "faultKo": "볼이 너무 뒤에 있어 너무 가파른 것",
+     "fixEn": "Keep the hands just slightly ahead of center",
+     "fixKo": "손을 가운데보다 살짝 앞에만 두세요",
+     "drillEn": "10 setups with a mirror behind the ball",
+     "drillKo": "공 뒤 거울을 두고 어드레스 10번"
+    },
+    {
+     "checkEn": [
+      "Slightly firmer wrist set than a bump-and-run",
+      "Club goes back three-quarter length"
+     ],
+     "checkKo": [
+      "범프앤런보다 살짝 단단한 손목 세팅",
+      "백스윙은 3/4 크기"
+     ],
+     "lengthEn": "Hands to hip height",
+     "lengthKo": "손이 골반 높이까지",
+     "landingEn": "The landing ring is your only thought",
+     "landingKo": "머릿속에는 착지 링만",
+     "faultEn": "Lifting the club with the arms only",
+     "faultKo": "팔만으로 클럽을 들어 올리는 것",
+     "fixEn": "Turn the shoulders and let the wrists set",
+     "fixKo": "어깨를 돌리며 손목이 자연스럽게 세팅되게",
+     "drillEn": "20 three-quarter backswings",
+     "drillKo": "3/4 백스윙 20번"
+    },
+    {
+     "checkEn": [
+      "Accelerate through the ball with the hands leading",
+      "Strike the ball then the turf — spin grabs on the second hop"
+     ],
+     "checkKo": [
+      "손을 앞세워 가속",
+      "공 먼저 잔디 — 두 번째 바운드에서 스핀이 잡아 줍니다"
+     ],
+     "lengthEn": "Commit to the speed",
+     "lengthKo": "스피드를 과감하게",
+     "landingEn": "Ball starts at the ring",
+     "landingKo": "공이 링에서 시작합니다",
+     "faultEn": "Flipping the face at the ball",
+     "faultKo": "임팩트에서 페이스를 풀어 버리는 것",
+     "fixEn": "Keep the face quiet and the hands firm",
+     "fixKo": "페이스는 조용히, 손은 단단히",
+     "drillEn": "10 low-check chips, watching the second bounce",
+     "drillKo": "두 번째 바운드를 보며 로우 체크 10번"
+    },
+    {
+     "checkEn": [
+      "Hands finish low and left",
+      "Club stays below waist height"
+     ],
+     "checkKo": [
+      "손은 낮게 왼쪽으로 마무리",
+      "클럽은 허리 높이 아래"
+     ],
+     "lengthEn": "A compact finish",
+     "lengthKo": "짧고 단단한 피니시",
+     "landingEn": "The ball hops once and checks",
+     "landingKo": "공이 한 번 튀고 섭니다",
+     "faultEn": "Long follow-through — the ball flies too far",
+     "faultKo": "팔로스루가 길어 공이 너무 많이 날아가는 것",
+     "fixEn": "Match the follow-through to the backswing",
+     "fixKo": "팔로스루를 백스윙 크기에 맞추세요",
+     "drillEn": "10 chips, calling out where it will land",
+     "drillKo": "착지 지점을 말하며 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Hold the finish and watch the check",
+      "Check the divot — ball first, turf after"
+     ],
+     "checkKo": [
+      "피니시를 유지하며 공이 서는 것 보기",
+      "디봇 확인 — 공 먼저, 잔디 나중"
+     ],
+     "lengthEn": "Balanced, compact finish",
+     "lengthKo": "균형 잡힌 짧은 피니시",
+     "landingEn": "Ball stops within a few feet",
+     "landingKo": "공이 몇 피트 안에 섭니다",
+     "faultEn": "Hitting behind the ball to help it stop",
+     "faultKo": "세우려고 일부러 뒤땅 치는 것",
+     "fixEn": "Rely on clean contact and the loft",
+     "fixKo": "깨끗한 임팩트와 로프트를 믿으세요",
+     "drillEn": "Play 10 low checks to a front pin",
+     "drillKo": "앞 핀을 향해 로우 체크 10번"
+    }
+   ]
+  },
+  {
+   "id": "toe_down",
+   "nameEn": "Toe-Down Bump",
+   "nameKo": "토 다운 굴리기",
+   "clubEn": "SW, toe down",
+   "clubKo": "샌드 웨지 토 다운",
+   "carryPct": 30,
+   "loftDeg": 42,
+   "peakPct": 5,
+   "bounces": 2,
+   "risk": 1,
+   "bestEn": "Thick rough or an awkward lie — the toe guarantees clean contact.",
+   "bestKo": "러프가 길거나 어정쩡한 라이 — 토로 맞히면 깨끗하게 맞습니다.",
+   "steps": [
+    {
+     "checkEn": [
+      "Stand the club on its toe — shaft more upright",
+      "Ball slightly back, hands slightly ahead"
+     ],
+     "checkKo": [
+      "클럽을 토로 세워 더 세운 샤프트",
+      "볼은 살짝 뒤, 손은 살짝 앞"
+     ],
+     "lengthEn": "Narrow stance, weight forward",
+     "lengthKo": "좁은 스탠스, 체중은 앞으로",
+     "landingEn": "A spot just on the green",
+     "landingKo": "그린 앞쪽의 한 지점",
+     "faultEn": "Laying the club flat — the heel catches the grass",
+     "faultKo": "클럽을 눕혀 힐이 러프에 걸리는 것",
+     "fixEn": "Hover the toe just behind the ball at address",
+     "fixKo": "어드레스에서 토를 공 뒤에 살짝 띄우세요",
+     "drillEn": "10 practice setups in thick grass",
+     "drillKo": "긴 러프에서 어드레스 10번"
+    },
+    {
+     "checkEn": [
+      "Hands and arms only — a putting-like stroke",
+      "The toe stays down through the swing"
+     ],
+     "checkKo": [
+      "팔만 사용 — 퍼트 같은 스트로크",
+      "스윙 내내 토가 아래로 유지"
+     ],
+     "lengthEn": "Hands to just past the knee",
+     "lengthKo": "손이 무릎을 살짝 지날 정도",
+     "landingEn": "Same landing spot every time",
+     "landingKo": "매번 같은 착지 지점",
+     "faultEn": "Rolling the wrists over and closing the face",
+     "faultKo": "손목을 돌려 페이스가 닫히는 것",
+     "fixEn": "Keep the toe pointing at the ground to the finish",
+     "fixKo": "피니시까지 토가 땅을 가리키게",
+     "drillEn": "20 backswings in thick rough",
+     "drillKo": "긴 러프에서 백스윙 20번"
+    },
+    {
+     "checkEn": [
+      "The toe slides through the grass cleanly",
+      "Ball first, grass second"
+     ],
+     "checkKo": [
+      "토가 잔디를 깨끗하게 통과",
+      "공 먼저, 잔디 나중"
+     ],
+     "lengthEn": "Firm, accelerating stroke",
+     "lengthKo": "단단하게 가속하는 스트로크",
+     "landingEn": "Ball lands and starts rolling",
+     "landingKo": "공이 떨어져 굴러가기 시작",
+     "faultEn": "Hitting it fat — the heel digs in",
+     "faultKo": "뒤땅 — 힐이 잔디에 박히는 것",
+     "fixEn": "Keep the shaft upright and the toe down",
+     "fixKo": "샤프트를 세우고 토를 아래로 유지",
+     "drillEn": "10 chips out of thick rough",
+     "drillKo": "긴 러프에서 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Low, putting-style follow-through",
+      "Clubface stays quiet — no roll-over"
+     ],
+     "checkKo": [
+      "낮은 퍼트식 팔로스루",
+      "페이스는 조용히 — 회전하지 않기"
+     ],
+     "lengthEn": "About 1.5× the backswing",
+     "lengthKo": "백스윙의 약 1.5배",
+     "landingEn": "The ball rolls out smoothly",
+     "landingKo": "공이 부드럽게 굴러갑니다",
+     "faultEn": "Lifting the club and flicking",
+     "faultKo": "클럽을 들어 휙 치는 것",
+     "fixEn": "Let the toe brush the grass to the finish",
+     "fixKo": "토가 잔디를 스치며 끝나게",
+     "drillEn": "10 toe-down chips to a hole 15 feet away",
+     "drillKo": "15피트 홀을 향해 토 다운 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Hold the finish low and look at the landing spot",
+      "Check for a clean strike — no grass trapped"
+     ],
+     "checkKo": [
+      "낮은 피니시를 유지하며 착지 지점 보기",
+      "깨끗한 임팩트 확인 — 잔디가 끼지 않았는지"
+     ],
+     "lengthEn": "Compact, balanced finish",
+     "lengthKo": "짧고 균형 잡힌 피니시",
+     "landingEn": "Ball runs out like a putt",
+     "landingKo": "퍼트처럼 굴러 나갑니다",
+     "faultEn": "Looking up before contact",
+     "faultKo": "임팩트 전에 고개를 드는 것",
+     "fixEn": "Keep your eyes on the spot until the ball lands",
+     "fixKo": "공이 떨어질 때까지 그 지점을 보세요",
+     "drillEn": "Play 5 toe-down bumps with your eyes closed at impact",
+     "drillKo": "임팩트 때 눈을 감고 토 다운 5번"
+    }
+   ]
+  },
+  {
+   "id": "flop",
+   "nameEn": "Flop",
+   "nameKo": "플롭 샷",
+   "clubEn": "LW (60°)",
+   "clubKo": "로프트 웨지 (LW)",
+   "carryPct": 95,
+   "loftDeg": 60,
+   "peakPct": 28,
+   "bounces": 1,
+   "risk": 3,
+   "bestEn": "Short-sided with a bunker or tight pin — a pure lob with almost no roll. High risk.",
+   "bestKo": "벙커·핀에 바싹 붙은 숏사이드 — 거의 굴러가지 않는 로브. 난이도 높음.",
+   "steps": [
+    {
+     "checkEn": [
+      "Open the face wide, then grip",
+      "Ball forward, weight 60% forward, hands low"
+     ],
+     "checkKo": [
+      "페이스를 넓게 열고 그립 잡기",
+      "볼은 앞쪽, 체중 60% 앞, 손은 낮게"
+     ],
+     "lengthEn": "Wide, stable stance",
+     "lengthKo": "넓고 안정적인 스탠스",
+     "landingEn": "Only a few feet of green — the ball stops almost where it lands",
+     "landingKo": "착지 후 몇 피트 안에 서야 함",
+     "faultEn": "Closing the face at setup",
+     "faultKo": "어드레스에서 페이스가 닫히는 것",
+     "fixEn": "Open the face first, take the grip without turning it",
+     "fixKo": "페이스를 먼저 열고 돌리지 않게 그립",
+     "drillEn": "10 practice setups in the Mirror with a coin under the face",
+     "drillKo": "페이스 아래 동전을 두고 어드레스 10번"
+    },
+    {
+     "checkEn": [
+      "Long, lazy backswing — hinge the wrists fully",
+      "Shoulders turn more than a chip"
+     ],
+     "checkKo": [
+      "길고 여유로운 백스윙 — 손목을 충분히",
+      "어깨 회전은 칩보다 크게"
+     ],
+     "lengthEn": "Hands to shoulder height — a full pitch swing",
+     "lengthKo": "손이 어깨 높이 — 풀 피치 스윙",
+     "landingEn": "Landing ring just in front of the hole",
+     "landingKo": "홀 바로 앞 착지 링",
+     "faultEn": "A short, steep swing — the club stabs down",
+     "faultKo": "짧고 가파른 스윙 — 클럽이 찍어 내려오는 것",
+     "fixEn": "Make a wide, slow backswing, not a hard one",
+     "fixKo": "힘 말고 넓고 느린 백스윙",
+     "drillEn": "10 slow-motion practice swings",
+     "drillKo": "느린 연습 스윙 10번"
+    },
+    {
+     "checkEn": [
+      "Accelerate hard through the ball — the ball must rise",
+      "Slip the clubhead under the ball off the bounce"
+     ],
+     "checkKo": [
+      "공을 지나며 강하게 가속 — 공이 떠야 합니다",
+      "바운스로 공 밑을 빠르게 통과"
+     ],
+     "lengthEn": "Fast through the ball, then slow after",
+     "lengthKo": "임팩트는 빠르게, 그 뒤는 천천히",
+     "landingEn": "Ball is high and dropping steeply",
+     "landingKo": "공이 높이 떠서 가파르게 떨어지는 순간",
+     "faultEn": "Bailing out — a flop needs full commitment",
+     "faultKo": "빠지는 것 — 플롭은 과감함이 필요",
+     "fixEn": "Pick a landing spot and see it, then swing through it",
+     "fixKo": "착지 지점을 정하고 그려 본 뒤 끝까지 휘두르세요",
+     "drillEn": "Hit 10 flops from a tight lie with a high-speed camera",
+     "drillKo": "단단한 라이에서 고속 촬영으로 플롭 10번"
+    },
+    {
+     "checkEn": [
+      "Finish high and full — the club finishes over the shoulder",
+      "Chest faces the target"
+     ],
+     "checkKo": [
+      "높고 온전한 피니시 — 어깨 위까지",
+      "가슴은 목표를 향해"
+     ],
+     "lengthEn": "Full, high finish",
+     "lengthKo": "높고 온전한 피니시",
+     "landingEn": "Ball lands dead — almost no roll",
+     "landingKo": "공이 거의 굴러가지 않고 섭니다",
+     "faultEn": "Stopping the swing after the ball",
+     "faultKo": "공을 친 뒤 스윙을 멈추는 것",
+     "fixEn": "Let the club wrap around your shoulders",
+     "fixKo": "클럽이 어깨 뒤까지 감기게 두세요",
+     "drillEn": "10 flop swings with a headcover under the ball",
+     "drillKo": "공 아래 헤드커버를 두고 플롭 스윙 10번"
+    },
+    {
+     "checkEn": [
+      "Watch the ball land softly and hold the pose",
+      "Make sure the divot is a shallow dollar bill"
+     ],
+     "checkKo": [
+      "공이 부드럽게 서는 것을 보며 자세 유지",
+      "디봇은 얇은 지폐 모양인지 확인"
+     ],
+     "lengthEn": "Balanced, high finish",
+     "lengthKo": "균형 잡힌 높은 피니시",
+     "landingEn": "Ball sits near the hole — nothing to chase",
+     "landingKo": "공이 홀 근처에 멈춤 — 더 굴러가지 않음",
+     "faultEn": "Looking up early and topping it",
+     "faultKo": "일찍 고개를 들어 공 위를 맞히는 것",
+     "fixEn": "Stay down and trust the loft",
+     "fixKo": "고개를 숙이지 않은 채 로프트를 믿으세요",
+     "drillEn": "Play 10 flop shots to a pin 5 steps away",
+     "drillKo": "5걸음 거리 핀을 향해 플롭 10번"
+    }
+   ]
+  },
+  {
+   "id": "hybrid",
+   "nameEn": "Putter-Style Chip",
+   "nameKo": "하이브리드 칩",
+   "clubEn": "Hybrid or 7-iron",
+   "clubKo": "하이브리드·7번 아이언",
+   "carryPct": 10,
+   "loftDeg": 22,
+   "peakPct": 2,
+   "bounces": 3,
+   "risk": 1,
+   "bestEn": "Fringe or light rough with a long stretch of green — rolls like a putt and never flies over.",
+   "bestKo": "프린지나 짧은 러프, 그린이 길게 펼쳐질 때 — 퍼트처럼 굴러가 절대 넘어가지 않습니다.",
+   "steps": [
+    {
+     "checkEn": [
+      "Grip it like a putter — hands together, straight arms",
+      "Ball in the middle of a putting stance"
+     ],
+     "checkKo": [
+      "퍼트처럼 그립 — 두 손을 모으고 팔은 곧게",
+      "퍼트 스탠스 가운데에 볼"
+     ],
+     "lengthEn": "Putting stance, feet square",
+     "lengthKo": "퍼트 스탠스, 발은 나란히",
+     "landingEn": "A spot on the fringe — the ball runs out from there",
+     "landingKo": "프린지 위 한 지점 — 그곳부터 굴러갑니다",
+     "faultEn": "Grabbing it like an iron and hinging the wrists",
+     "faultKo": "아이언처럼 잡고 손목을 꺾는 것",
+     "fixEn": "Grip down and hold it like your putter",
+     "fixKo": "그립을 짧게 잡고 퍼터처럼 쥐세요",
+     "drillEn": "10 practice strokes comparing it to your putter",
+     "drillKo": "퍼터와 비교하며 스트로크 10번"
+    },
+    {
+     "checkEn": [
+      "Rock the shoulders — no wrist break",
+      "Same stroke length as a long putt"
+     ],
+     "checkKo": [
+      "어깨를 흔들 듯 — 손목은 고정",
+      "긴 퍼트와 같은 스트로크 길이"
+     ],
+     "lengthEn": "Just past the back foot",
+     "lengthKo": "뒷발을 살짝 지날 정도",
+     "landingEn": "Eyes on a spot 3 feet ahead of the ball",
+     "landingKo": "공 앞 3피트 지점에 시선",
+     "faultEn": "Wristy, chopping motion",
+     "faultKo": "손목을 쓰는 내리찍는 동작",
+     "fixEn": "Keep the arms like a triangle",
+     "fixKo": "팔이 삼각형을 유지하게",
+     "drillEn": "20 strokes looking at the hole",
+     "drillKo": "홀을 보며 스트로크 20번"
+    },
+    {
+     "checkEn": [
+      "Ball first, a whisper of grass",
+      "The hybrid face lifts it just over the fringe"
+     ],
+     "checkKo": [
+      "공 먼저, 잔디는 아주 얇게",
+      "하이브리드 페이스가 프린지를 살짝 넘깁니다"
+     ],
+     "lengthEn": "Smooth, steady speed",
+     "lengthKo": "매끄럽고 일정한 속도",
+     "landingEn": "Ball hops once onto the green",
+     "landingKo": "공이 그린에 한 번 튀어 오릅니다",
+     "faultEn": "Hitting it fat — digging the hybrid into the rough",
+     "faultKo": "뒤땅 — 하이브리드가 러프에 박히는 것",
+     "fixEn": "Hands slightly ahead, hit down a little",
+     "fixKo": "손을 살짝 앞에 두고 약간 내려 치세요",
+     "drillEn": "10 hybrid chips from the fringe",
+     "drillKo": "프린지에서 하이브리드 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Putter-length follow-through",
+      "Clubhead stays low and points at the hole"
+     ],
+     "checkKo": [
+      "퍼트 길이의 팔로스루",
+      "클럽헤드는 낮게, 홀을 가리키며"
+     ],
+     "lengthEn": "Same length as the backswing",
+     "lengthKo": "백스윙과 같은 길이",
+     "landingEn": "The ball rolls like a putt — read the speed",
+     "landingKo": "공이 퍼트처럼 굴러갑니다 — 속도를 읽으세요",
+     "faultEn": "Long follow-through and flying the ball",
+     "faultKo": "팔로스루가 길어 공이 뜨는 것",
+     "fixEn": "Match backswing and follow-through",
+     "fixKo": "백스윙과 팔로스루 길이를 맞추세요",
+     "drillEn": "10 chips, calling the distance out loud before each",
+     "drillKo": "매번 거리를 말하며 칩 10번"
+    },
+    {
+     "checkEn": [
+      "Watch the ball roll and hold the pose",
+      "Check the landing spot — nothing flew"
+     ],
+     "checkKo": [
+      "공이 굴러가는 것을 보며 자세 유지",
+      "착지 지점 확인 — 뜬 공이 없었는지"
+     ],
+     "lengthEn": "Balanced putting finish",
+     "lengthKo": "균형 잡힌 퍼트 피니시",
+     "landingEn": "Ball rolls to tap-in range",
+     "landingKo": "공이 탭인 거리까지 굴러갑니다",
+     "faultEn": "Looking up to watch too early",
+     "faultKo": "너무 빨리 고개를 들어 보는 것",
+     "fixEn": "Hold the finish like a putt",
+     "fixKo": "퍼트처럼 피니시를 유지",
+     "drillEn": "Play 5 hybrid chips, each from a different fringe lie",
+     "drillKo": "다른 프린지 라이에서 하이브리드 칩 5번"
+    }
+   ]
+  }
+ ],
+ "grainTips": [
+  {
+   "en": "Grain grows toward water or shade — on Bermuda greens it tends to grow down the slope, so putts with the grain are faster.",
+   "ko": "잔디 결은 물이나 그늘 쪽으로 자랍니다 — 버뮤다 그린에서는 경사 아래로 자라며, 결을 따라가는 퍼트가 더 빠릅니다."
+  },
+  {
+   "en": "Shiny leaves face away from you: a putt into shiny grain is slower. Dull leaves mean down-grain and a faster putt.",
+   "ko": "잎이 반짝이면 결이 뒤로 가는 방향 — 반짝이는 면을 향한 퍼트는 느리고, 칙칙한 잎은 순결이라 빠릅니다."
+  },
+  {
+   "en": "Break is biggest where the ball is slowest — near the hole. Play more break on downhill and sidehill putts.",
+   "ko": "공이 가장 느려지는 홀 근처에서 브레이크가 가장 큽니다 — 내리막·경사 퍼트에서는 브레이크를 넉넉히 보세요."
+  },
+  {
+   "en": "A ball rolling uphill breaks less than you think; a dying downhill putt breaks twice as much.",
+   "ko": "오르막으로 구르는 공은 생각보다 덜 꺾이고, 죽어가는 내리막 퍼트는 두 배로 꺾입니다."
+  },
+  {
+   "en": "After rain, read break with your feet — stand on the line and feel which way your weight falls.",
+   "ko": "비 온 뒤에는 발로 브레이크를 읽으세요 — 라인에 서서 체중이 어느 쪽으로 쏠리는지 느껴 보세요."
+  },
+  {
+   "en": "Watch other players' putts on the same line — they show you today's true green speed.",
+   "ko": "같은 라인에서 다른 사람의 퍼트를 보세요 — 오늘 그린의 실제 속도를 알려 줍니다."
+  }
+ ]
+}
